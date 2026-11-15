@@ -37,7 +37,7 @@ public class RomanToInteger {
 
     public static void main(String[] args) {
 
-        String s = "MCMXCIVI";
+        String s = "MCMXCI";
 
         int answer = romanToInt(s);
 
